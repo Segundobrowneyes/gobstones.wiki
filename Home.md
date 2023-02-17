@@ -21,17 +21,17 @@ exit es un comando en Bash que se utiliza para terminar la ejecución de un scri
 
 El comando exit puede recibir un argumento opcional, que es un número entero. Este número se conoce como "código de salida" y se utiliza para indicar el estado de la salida. Por convención, un código de salida de 0 indica una salida exitosa, mientras que cualquier otro número indica un error. Por ejemplo:
 
-# Ejemplo de código de salida exitoso
-exit 0
+`# Ejemplo de código de salida exitoso`
+`exit 0`
 
-# Ejemplo de código de salida con error
-exit 1
+`# Ejemplo de código de salida con error`
+`exit 1`
 
 En los scripts de Bash, es común utilizar el comando exit para indicar el final del script y para proporcionar un código de salida que indique el resultado de la ejecución del script. Por ejemplo:
-# Script de ejemplo
-if [ $# -ne 2 ]; then
-    echo "Error: se requieren dos argumentos."
-    exit 1
-fi
-echo "Los argumentos proporcionados son $1 y $2"
-exit 0
+`# Script de ejemplo`
+``if [ $# -ne 2 ]; then``
+    ``echo "Error: se requieren dos argumentos."``
+    ``exit 1``
+``fi``
+`echo "Los argumentos proporcionados son  y "`
+`exit 0`
